@@ -1,0 +1,22 @@
+spring:
+  config:
+    activate:
+      on-profile: dev, default
+  kafka:
+    bootstrap-servers: localhost:10002
+  user-service:
+    url: http://localhost:8080
+logging:
+  level:
+    com.example: debug
+server:
+  port: 9005
+---
+spring:
+  config:
+    activate:
+      on-profile: prod
+  kafka:
+    bootstrap-servers: kafka-1:10001
+  user-service:
+    url: http://scenergy-spring:8080

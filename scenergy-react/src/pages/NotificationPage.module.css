@@ -1,0 +1,15 @@
+.notificationMain {
+    display: flex;
+    height: 100vh;
+    z-index: 100;
+}
+
+.navbarBox {
+    width: 17%;
+}
+
+.rightMainBox {
+    padding-left: 20px;
+    padding-top: 20px;
+    width: 83%;
+}

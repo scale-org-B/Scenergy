@@ -1,0 +1,76 @@
+.mainContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.center {
+    text-align: center;
+}
+
+.back {
+    background-color: rgba(255, 255, 255, 0.6);
+    /*    set border */
+    /*border 두께 설정*/
+    height: 207px;
+    width: 100vw;
+    padding: 40px;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.logo {
+    width: 500px;
+    height: 124px;
+}
+
+.firstBack {
+    background-color: rgba(255, 255, 255, 0.8);
+    /*    set border */
+    /*border 두께 설정*/
+    padding: 40px;
+    border-radius: 6px;
+    animation: transparent 5s forwards;
+}
+
+
+.background {
+    width: 900px;
+    height: 400px;
+    object-fit: cover;
+    position: absolute;
+    z-index: -1;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+}
+
+@keyframes blur {
+    0% {
+        filter: blur(0);
+    }
+    100% {
+        filter: blur(5px);
+    }
+}
+
+@keyframes transparent {
+    0% {
+        opacity: 0;
+    }
+    70% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+.video {
+    height: 100%;
+    animation: blur 5s forwards;
+
+    position: absolute;
+    z-index: -1;
+}

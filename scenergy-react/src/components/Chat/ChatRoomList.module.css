@@ -1,0 +1,129 @@
+.roomListGlobal {
+  padding: 10px;
+  width: 30vi;
+  display: flex;
+  background-color: #ffffff;
+  border-right: 1px solid rgba(140, 140, 140, 0.32);
+  flex-direction: column;
+  transition: all 0.3s ease-in-out;
+}
+
+.roomListHeader {
+  margin: 0 10px;
+  display: flex;
+  flex-direction: column;
+}
+.roomUserContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.message {
+  margin: 0 10px;
+}
+
+.listUserNickname {
+  margin-left: 10px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+}
+
+.dialogSearchGlobal {
+  z-index: 1;
+  padding: 10px;
+}
+
+.dialogSearchGlobal span {
+  font-weight: bold;
+}
+
+.dialogSearchInput {
+  padding: 5px;
+  width: 300px;
+  border: none;
+  margin-left: 10px;
+  background-color: transparent;
+}
+
+.dialogSearchInput:focus {
+  border: none;
+  outline: none;
+}
+
+.dialogUserList {
+  margin: 10px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 30px;
+}
+
+.dialogUserNick {
+  font-weight: bold;
+}
+
+.searchResultTrue,
+.searchResultFalse {
+  margin-top: auto;
+}
+
+.chatFieldInfo {
+  display: flex;
+}
+
+.createBtn {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: auto;
+}
+.roomListContainer {
+  margin: 10px;
+  display: flex;
+  flex-direction: column;
+  height: calc(100vh - 70px);
+  overflow: auto;
+}
+
+.listItemContainer {
+  text-decoration: none;
+  color: black;
+  padding: 10px;
+  height: 70px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  padding-bottom: 7%;
+  border-bottom: 1px solid rgba(140, 140, 140, 0.32);
+}
+
+.listItemContainer:hover,
+.listItemContainer:focus {
+  background-color: #f1f1f1;
+  transition: 0.3s ease-in-out;
+}
+
+.listUserProfileImg {
+  width: 50px;
+}
+
+.listContainer {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+
+.listContentContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.chatLastMsg {
+  color: #8c8c8c;
+}

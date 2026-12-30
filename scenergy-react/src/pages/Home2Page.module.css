@@ -1,0 +1,12 @@
+.content {
+    display: flex;
+    height: 100vh;
+}
+
+.navbar {
+    width: 17%;
+}
+
+.video {
+    width: 83%;
+}

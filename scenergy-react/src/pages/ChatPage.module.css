@@ -1,0 +1,15 @@
+.chatPageGlobal {
+  display: flex;
+  height: 100vh;
+  transition: transform 0.5s ease;
+}
+
+.chatPageNavbar {
+  width: 17%;
+}
+
+.chatsBox {
+  width: 83%;
+  display: flex;
+  height: 100vh;
+}
